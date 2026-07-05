@@ -1,0 +1,11 @@
+train.csv
+test.csv
+sample_submission.csv
+external_original.csv
+*.npy
+__pycache__/
+.venv/
+.claude/
+.auto-trainer-output.log
+catboost_info/
+.DS_Store

@@ -1,0 +1,41 @@
+[
+  {
+    "short": "ridge",
+    "parent_id": "221616cdcbbb72e67bd6660cd4b57a4ff7dada224753c7d96932ef951703dc93",
+    "parent_exp": "exp_494543ee84f8",
+    "architecture_class": "linear",
+    "depth": 2,
+    "config_delta": {
+      "model_type": "ridge_classifier"
+    },
+    "hypothesis": "RidgeClassifier at depth 2 for linear class",
+    "exp_id": "exp_558d5dba7b46",
+    "worktree_path": ".auto-trainer/worktrees/exp_558d5dba7b46"
+  },
+  {
+    "short": "lasso_lr",
+    "parent_id": "221616cdcbbb72e67bd6660cd4b57a4ff7dada224753c7d96932ef951703dc93",
+    "parent_exp": "exp_494543ee84f8",
+    "architecture_class": "linear",
+    "depth": 3,
+    "config_delta": {
+      "penalty": "l1"
+    },
+    "hypothesis": "L1-penalized SGDClassifier at depth 3 for linear class",
+    "exp_id": "exp_fb4cf63cdae9",
+    "worktree_path": ".auto-trainer/worktrees/exp_fb4cf63cdae9"
+  },
+  {
+    "short": "lgb_final",
+    "parent_id": "1ba53d016209c4fd1e468649d331b4a540a931044c34cc29e9c0877a675039a4",
+    "parent_exp": "exp_f1a535b8f74c",
+    "architecture_class": "tree_based",
+    "depth": 3,
+    "config_delta": {
+      "learning_rate": 0.01
+    },
+    "hypothesis": "Lower learning rate (0.01) with 1000 trees at depth 3",
+    "exp_id": "exp_0534301d5668",
+    "worktree_path": ".auto-trainer/worktrees/exp_0534301d5668"
+  }
+]

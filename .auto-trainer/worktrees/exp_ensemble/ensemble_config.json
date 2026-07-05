@@ -1,0 +1,12 @@
+{
+  "status": "DONE",
+  "selected_models": [
+    {
+      "exp_id": "exp_0534301d5668",
+      "weight": 1.0
+    }
+  ],
+  "ensemble_score": 0.9499294684374169,
+  "best_single_score": 0.9499294684374169,
+  "beats_best_single": false
+}

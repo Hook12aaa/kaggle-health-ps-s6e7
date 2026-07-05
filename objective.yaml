@@ -1,0 +1,10 @@
+dataset:
+  train: ./train.csv
+  test: ./test.csv
+target_column: health_condition
+competition:
+  metric: balanced_accuracy
+  metric_direction: maximize
+submission_format:
+  id_column: id
+  prediction_column: health_condition

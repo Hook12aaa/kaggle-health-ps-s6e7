@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "dataset_path": "train.csv",
+  "timestamp": "2026-07-05T07:12:45.426598+00:00",
+  "mitigation_rounds": 0,
+  "checks": {
+    "shape_and_size": {
+      "passed": true,
+      "samples": 690088,
+      "features": 13,
+      "samples_per_feature": 53083.69,
+      "test_samples": 295753
+    },
+    "data_types": {
+      "passed": true,
+      "columns_checked": 13,
+      "coercion_failures": {},
+      "max_coercion_failure_rate": 0.0,
+      "dtypes": {
+        "sleep_duration": "float64",
+        "heart_rate": "float64",
+        "bmi": "float64",
+        "calorie_expenditure": "float64",
+        "step_count": "float64",
+        "exercise_duration": "float64",
+        "water_intake": "float64",
+        "diet_type": "str",
+        "stress_level": "str",
+        "sleep_quality": "str",
+        "physical_activity_level": "str",
+        "smoking_alcohol": "str",
+        "gender": "str"
+      }
+    },
+    "missing_values": {
+      "passed": true,
+      "columns_with_missing": 13,
+      "details": {
+        "sleep_duration": {
+          "missing_pct": 11.01,
+          "band": "moderate"
+        },
+        "heart_rate": {
+          "missing_pct": 1.14,
+          "band": "low"
+        },
+        "bmi": {
+          "missing_pct": 2.01,
+          "band": "low"
+        },
+        "calorie_expenditure": {
+          "missing_pct": 7.66,
+          "band": "moderate"
+        },
+        "step_count": {
+          "missing_pct": 2.02,
+          "band": "low"
+        },
+        "exercise_duration": {
+          "missing_pct": 1.0,
+          "band": "low"
+        },
+        "water_intake": {
+          "missing_pct": 6.3,
+          "band": "moderate"
+        },
+        "diet_type": {
+          "missing_pct": 1.0,
+          "band": "low"
+        },
+        "stress_level": {
+          "missing_pct": 12.0,
+          "band": "moderate"
+        },
+        "sleep_quality": {
+          "missing_pct": 8.45,
+          "band": "moderate"
+        },
+        "physical_activity_level": {
+          "missing_pct": 5.31,
+          "band": "moderate"
+        },
+        "smoking_alcohol": {
+          "missing_pct": 4.14,
+          "band": "low"
+        },
+        "gender": {
+          "missing_pct": 3.1,
+          "band": "low"
+        }
+      }
+    },
+    "target_variable": {
+      "passed": true,
+      "name": "health_condition",
+      "dtype": "str",
+      "missing_pct": 0.0,
+      "class_distribution": {
+        "at-risk": 592561,
+        "unhealthy": 57724,
+        "fit": 39803
+      },
+      "class_percentages": {
+        "at-risk": 85.87,
+        "unhealthy": 8.36,
+        "fit": 5.77
+      }
+    },
+    "duplicates": {
+      "passed": true,
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "unique_rows": 690088
+    },
+    "distributions": {
+      "passed": true,
+      "skewness": {
+        "sleep_duration": -0.0082,
+        "heart_rate": 0.0004,
+        "bmi": 0.0246,
+        "calorie_expenditure": -0.1839,
+        "step_count": -0.1802,
+        "exercise_duration": -0.3746,
+        "water_intake": 0.11
+      },
+      "high_skew_columns": [],
+      "zero_variance_columns": [],
+      "near_constant_columns": [
+        "sleep_duration",
+        "heart_rate",
+        "bmi",
+        "calorie_expenditure",
+        "exercise_duration",
+        "water_intake",
+        "diet_type",
+        "stress_level",
+        "sleep_quality",
+        "physical_activity_level",
+        "smoking_alcohol",
+        "gender"
+      ]
+    },
+    "correlations": {
+      "passed": true,
+      "redundant_pairs": [],
+      "leakage_suspects": [],
+      "high_vif_columns": {}
+    },
+    "outliers": {
+      "passed": true,
+      "mad_outlier_pct_by_column": {
+        "sleep_duration": 0.0,
+        "heart_rate": 0.0,
+        "bmi": 0.03,
+        "calorie_expenditure": 0.04,
+        "step_count": 0.0,
+        "exercise_duration": 0.0,
+        "water_intake": 0.09
+      }
+    },
+    "schema_match": {
+      "passed": true,
+      "extra_in_train": [],
+      "extra_in_test": []
+    }
+  }
+}

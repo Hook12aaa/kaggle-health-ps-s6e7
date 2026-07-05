@@ -1,0 +1,305 @@
+{
+  "primary_metric_key": "balanced_accuracy",
+  "metric_direction": "maximize",
+  "nodes": {
+    "exp_000": {
+      "exp_id": "exp_000",
+      "parent": null,
+      "depth": 0,
+      "architecture_class": "linear",
+      "model": "LogisticRegression",
+      "config_hash": "8e693a13a0fcaa3c399bdaca60fc23198d3e45b310bc9fa86b7ed514d34498ae",
+      "sha": "3382c2f3db25d2345b6de5ba4b5c490b46783d2841f2fbfbc20ed85f8755abcc",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.7545172290189367,
+        "accuracy": 0.6605370314017013,
+        "f1_macro": 0.5206970564921444,
+        "train_balanced_accuracy": 0.7533
+      },
+      "trainable_params": 120,
+      "worktree_path": ".auto-trainer/worktrees/exp_000/"
+    },
+    "exp_503f966ae499": {
+      "exp_id": "exp_503f966ae499",
+      "parent": "exp_000",
+      "depth": 1,
+      "architecture_class": "tree_based",
+      "model": "LGBMClassifier",
+      "config_hash": "49c3552474d89dc602907ad1bf52b77817c140e028fae2c21bf44444a57f3fe0",
+      "sha": "7e87344a27fe44a1cac112c3df86b14e09c62d0c99c3cd98463bb728c5c00ad9",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.9498178911404102,
+        "accuracy": 0.939573099160979,
+        "f1_macro": 0.8667007367626781
+      },
+      "trainable_params": 46500,
+      "worktree_path": ".auto-trainer/worktrees/exp_503f966ae499/",
+      "evaluation": {
+        "verdict": "ACCEPT",
+        "relative_change": 0.2588418853939409
+      },
+      "review": {
+        "verdict": "KEEP",
+        "param_ratio": 387.5,
+        "efficiency": 0.0006679790590811377
+      }
+    },
+    "exp_ce09dcee0e11": {
+      "exp_id": "exp_ce09dcee0e11",
+      "parent": "exp_000",
+      "depth": 1,
+      "architecture_class": "tree_based",
+      "model": "XGBClassifier",
+      "config_hash": "08c8c569090bbf91a747ad438ab47c13389f509261234d95a012640ef2c22854",
+      "sha": "06fbb6fc78490e0f3056789f0e29fbe2b5a939f19ba689e3fc3031373f099f86",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.9497641081639401,
+        "accuracy": 0.9399715979075193,
+        "f1_macro": 0.867536140173967
+      },
+      "trainable_params": 46500,
+      "worktree_path": ".auto-trainer/worktrees/exp_ce09dcee0e11/",
+      "evaluation": {
+        "verdict": "ACCEPT",
+        "relative_change": 0.2587706040839832
+      },
+      "review": {
+        "verdict": "KEEP",
+        "param_ratio": 387.5,
+        "efficiency": 0.0006677951073135051
+      }
+    },
+    "exp_f98a0c1a171f": {
+      "exp_id": "exp_f98a0c1a171f",
+      "parent": "exp_000",
+      "depth": 1,
+      "architecture_class": "catboost",
+      "model": "CatBoostClassifier",
+      "config_hash": "88374f40bd28fb6f00afab9e66b232913609488276cf42f3c85c10f27e605501",
+      "sha": "cd4c9535a62ee150477a5f0c200c11d482b1a34b5f7c2cceb6b6ebbd37aef1f3",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.9494782685002424,
+        "accuracy": 0.9369864800243447,
+        "f1_macro": 0.8619445372999498
+      },
+      "trainable_params": 46500,
+      "worktree_path": ".auto-trainer/worktrees/exp_f98a0c1a171f/",
+      "evaluation": {
+        "verdict": "ACCEPT",
+        "relative_change": 0.25839176626199034
+      },
+      "review": {
+        "verdict": "KEEP",
+        "param_ratio": 387.5,
+        "efficiency": 0.0006668174613212654
+      }
+    },
+    "exp_494543ee84f8": {
+      "exp_id": "exp_494543ee84f8",
+      "parent": "exp_000",
+      "depth": 1,
+      "architecture_class": "linear",
+      "model": "SGDClassifier",
+      "config_hash": "57d95b56f8eef999bde4079ea7fd06d3c47d06ac7b9a6073215546174aeb77d4",
+      "sha": "221616cdcbbb72e67bd6660cd4b57a4ff7dada224753c7d96932ef951703dc93",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.8758359031498427,
+        "accuracy": 0.9343708791606892,
+        "f1_macro": 0.836957428865539
+      },
+      "trainable_params": 120,
+      "worktree_path": ".auto-trainer/worktrees/exp_494543ee84f8/",
+      "evaluation": {
+        "verdict": "ACCEPT",
+        "relative_change": 0.160789799708949
+      },
+      "review": {
+        "verdict": "KEEP_WITH_CONCERNS"
+      }
+    },
+    "exp_f1a535b8f74c": {
+      "exp_id": "exp_f1a535b8f74c",
+      "parent": "exp_503f966ae499",
+      "depth": 2,
+      "architecture_class": "tree_based",
+      "model": "LGBMClassifier_tuned",
+      "config_hash": "d79e3ca1915a97cf961b3fa6ecd373a3e20b074fdab570c49efda16f62f0e53c",
+      "sha": "1ba53d016209c4fd1e468649d331b4a540a931044c34cc29e9c0877a675039a4",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.9496759986189113,
+        "accuracy": 0.9400802793838485,
+        "f1_macro": 0.8676125967773202
+      },
+      "trainable_params": 93000,
+      "worktree_path": ".auto-trainer/worktrees/exp_f1a535b8f74c/",
+      "evaluation": {
+        "verdict": "ACCEPT",
+        "relative_change": 0.25865382802952075
+      },
+      "review": {
+        "verdict": "KEEP"
+      }
+    },
+    "exp_a9272d0cb647": {
+      "exp_id": "exp_a9272d0cb647",
+      "parent": "exp_503f966ae499",
+      "depth": 2,
+      "architecture_class": "tree_based",
+      "model": "LGBMClassifier_deep",
+      "config_hash": "7e7da478faf532cd68a3dfe694d73b3703573a12efa23618bc62b716f85ff1a5",
+      "sha": "a2d0ba978f61f43888b54752eecdf51c62b377a5c8882a215ff0cdb94c638f8b",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.9489895863907819,
+        "accuracy": 0.9423046269327189,
+        "f1_macro": 0.8714625369136121
+      },
+      "trainable_params": 94500,
+      "worktree_path": ".auto-trainer/worktrees/exp_a9272d0cb647/",
+      "evaluation": {
+        "verdict": "ACCEPT",
+        "relative_change": 0.25774409104575186
+      },
+      "review": {
+        "verdict": "KEEP"
+      }
+    },
+    "exp_558d5dba7b46": {
+      "exp_id": "exp_558d5dba7b46",
+      "parent": "exp_494543ee84f8",
+      "depth": 2,
+      "architecture_class": "linear",
+      "model": "RidgeClassifier",
+      "config_hash": "03667943a8f8c53a8676f651509e3a493ded3a19013f55b44c6cb90084bc558d",
+      "sha": "6d92def0c75cb6210481c7e26010f98a0e102ccc2f78768159da0e2f7083055c",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.8351394524405604,
+        "accuracy": 0.6627903606775928,
+        "f1_macro": 0.5467709947075629
+      },
+      "trainable_params": 120,
+      "worktree_path": ".auto-trainer/worktrees/exp_558d5dba7b46/"
+    },
+    "exp_fb4cf63cdae9": {
+      "exp_id": "exp_fb4cf63cdae9",
+      "parent": "exp_494543ee84f8",
+      "depth": 2,
+      "architecture_class": "linear",
+      "model": "SGDClassifier_L1",
+      "config_hash": "7215b7b724b44b1d81998802ddccc66b22927259142204763a2952aec86f2345",
+      "sha": "be6274cdb1751a9cb5c6096ad9b9f904c32e1c564ce0bc4fb4f864a032967ba3",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.690643180847282,
+        "accuracy": 0.8442232172615166,
+        "f1_macro": 0.6455068746788236
+      },
+      "trainable_params": 120,
+      "worktree_path": ".auto-trainer/worktrees/exp_fb4cf63cdae9/"
+    },
+    "exp_0534301d5668": {
+      "exp_id": "exp_0534301d5668",
+      "parent": "exp_f1a535b8f74c",
+      "depth": 3,
+      "architecture_class": "tree_based",
+      "model": "LGBMClassifier_lowlr",
+      "config_hash": "da92ac305e5bd4a65f18323a67da5222e08e0d479f5857a122e6d9c7b031be39",
+      "sha": "b1cc99169d4058792c41c236d34ecb9d20cd0419ebeb90f6f7c3b566e010d7bc",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.9499294684374169,
+        "accuracy": 0.9380153313335942,
+        "f1_macro": 0.864106037144914
+      },
+      "trainable_params": 93000,
+      "worktree_path": ".auto-trainer/worktrees/exp_0534301d5668/"
+    },
+    "exp_3b37ce8977c4": {
+      "exp_id": "exp_3b37ce8977c4",
+      "parent": "exp_494543ee84f8",
+      "depth": 2,
+      "architecture_class": "linear",
+      "model": "SGDClassifier_a2",
+      "config_hash": "50232c4c04949c3cbe801e2f8edfbd5ab9de52704c6d84cce7075bd0bd5ff623",
+      "sha": "202bab969dcbaf6f9f2b527ebf4ad819e21b4e8e01570b2b065acc6c6641a56b",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.873405225731905,
+        "accuracy": 0.9348128504977612,
+        "f1_macro": 0.8368399072352806
+      },
+      "trainable_params": 120,
+      "worktree_path": ".auto-trainer/worktrees/exp_3b37ce8977c4/"
+    },
+    "exp_8199dbaae190": {
+      "exp_id": "exp_8199dbaae190",
+      "parent": "exp_3b37ce8977c4",
+      "depth": 3,
+      "architecture_class": "linear",
+      "model": "SGDClassifier_a3",
+      "config_hash": "555e90688b01cceed7e0ad9c291844d61a0f66cab314ce81516600019bd5a686",
+      "sha": "2f6d65fe15810047ec8ea69ebfd7dda73c79fdad5e4f2f2126e4e2d20a94a7e9",
+      "status": "DONE",
+      "metrics": {
+        "balanced_accuracy": 0.8733347170411552,
+        "accuracy": 0.9345302786593053,
+        "f1_macro": 0.836376697703781
+      },
+      "trainable_params": 120,
+      "worktree_path": ".auto-trainer/worktrees/exp_8199dbaae190/"
+    }
+  },
+  "pareto_front": [
+    "exp_503f966ae499",
+    "exp_494543ee84f8",
+    "exp_0534301d5668"
+  ],
+  "pareto_history": [
+    [
+      "exp_000"
+    ],
+    [
+      "exp_000",
+      "exp_503f966ae499"
+    ],
+    [
+      "exp_494543ee84f8",
+      "exp_503f966ae499"
+    ],
+    [
+      "exp_0534301d5668",
+      "exp_494543ee84f8",
+      "exp_503f966ae499"
+    ],
+    [
+      "exp_0534301d5668",
+      "exp_494543ee84f8",
+      "exp_503f966ae499"
+    ]
+  ],
+  "class_status": {
+    "catboost": {
+      "status": "EXHAUSTED",
+      "best": 0.9494782685002424,
+      "depth": 1
+    },
+    "linear": {
+      "status": "EXHAUSTED",
+      "best": 0.8758359031498427,
+      "depth": 3
+    },
+    "tree_based": {
+      "status": "EXHAUSTED",
+      "best": 0.9499294684374169,
+      "depth": 3
+    }
+  },
+  "global_status": "CONVERGED"
+}

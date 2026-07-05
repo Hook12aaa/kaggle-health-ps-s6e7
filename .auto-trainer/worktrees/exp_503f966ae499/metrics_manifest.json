@@ -1,0 +1,22 @@
+{
+  "primary_metric": "balanced_accuracy",
+  "metric_direction": "maximize",
+  "metrics": [
+    {
+      "name": "balanced_accuracy",
+      "type": "higher_better",
+      "extraction_command": "python -c \"import json; print(json.load(open('.auto-trainer/worktrees/exp_503f966ae499/metrics.json'))['balanced_accuracy'])\""
+    },
+    {
+      "name": "accuracy",
+      "type": "higher_better",
+      "extraction_command": "python -c \"import json; print(json.load(open('.auto-trainer/worktrees/exp_503f966ae499/metrics.json'))['accuracy'])\""
+    },
+    {
+      "name": "f1_macro",
+      "type": "higher_better",
+      "extraction_command": "python -c \"import json; print(json.load(open('.auto-trainer/worktrees/exp_503f966ae499/metrics.json'))['f1_macro'])\""
+    }
+  ],
+  "output_path": "metrics.json"
+}

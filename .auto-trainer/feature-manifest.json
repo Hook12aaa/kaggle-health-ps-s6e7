@@ -1,0 +1,146 @@
+{
+  "input_data_hash": "sha256:424d744d0344b14b7888b901d79db536f6ffbe73229809a736247ff812416fed",
+  "features_py_hash": "sha256:3ae8512cff59adca3098cdd8a350eda9536a1e0d0ed655943dc7f43c5055f399",
+  "output_columns": [
+    "activity_score",
+    "bmi_category",
+    "bmi_deviation",
+    "bmi_heart_rate",
+    "calorie_expenditure_missing",
+    "calorie_per_exercise_min",
+    "calorie_per_step",
+    "diet_type_encoded",
+    "gender_female",
+    "gender_male",
+    "health_index",
+    "hr_deviation_from_normal",
+    "lifestyle_score",
+    "physical_activity_level_missing",
+    "physical_activity_level_ord",
+    "sleep_adequate",
+    "sleep_duration_missing",
+    "sleep_exercise_ratio",
+    "sleep_quality_missing",
+    "sleep_quality_ord",
+    "smoking_alcohol_ord",
+    "steps_category",
+    "steps_per_exercise_min",
+    "stress_level_missing",
+    "stress_level_ord",
+    "stress_sleep_interaction",
+    "water_intake_missing",
+    "water_per_calorie"
+  ],
+  "proposals": [
+    {
+      "name": "ordinal_encodings",
+      "source_columns": [
+        "stress_level",
+        "sleep_quality",
+        "physical_activity_level",
+        "smoking_alcohol"
+      ],
+      "transformation": "map ordered categories to 0/1/2",
+      "rationale": "preserve ordinal relationships for linear models",
+      "expected_impact": "high"
+    },
+    {
+      "name": "bmi_category",
+      "source_columns": [
+        "bmi"
+      ],
+      "transformation": "bin into WHO categories",
+      "rationale": "clinical BMI thresholds define health risk",
+      "expected_impact": "high"
+    },
+    {
+      "name": "sleep_adequate",
+      "source_columns": [
+        "sleep_duration"
+      ],
+      "transformation": "bin into short/normal/long",
+      "rationale": "7-9h is recommended sleep duration",
+      "expected_impact": "medium"
+    },
+    {
+      "name": "steps_category",
+      "source_columns": [
+        "step_count"
+      ],
+      "transformation": "bin into activity tiers",
+      "rationale": "<5000 is sedentary, >10000 is active per CDC",
+      "expected_impact": "medium"
+    },
+    {
+      "name": "ratio_features",
+      "source_columns": [
+        "calorie_expenditure",
+        "step_count",
+        "exercise_duration",
+        "water_intake"
+      ],
+      "transformation": "pairwise ratios",
+      "rationale": "efficiency metrics capture health behavior consistency",
+      "expected_impact": "high"
+    },
+    {
+      "name": "composite_scores",
+      "source_columns": [
+        "sleep_quality_ord",
+        "stress_level_ord",
+        "physical_activity_level_ord",
+        "smoking_alcohol_ord",
+        "bmi_category"
+      ],
+      "transformation": "weighted sums of ordinal features",
+      "rationale": "health indices combine multiple lifestyle dimensions",
+      "expected_impact": "high"
+    },
+    {
+      "name": "interactions",
+      "source_columns": [
+        "stress_level_ord",
+        "sleep_quality_ord",
+        "bmi",
+        "heart_rate"
+      ],
+      "transformation": "pairwise products",
+      "rationale": "stress-sleep and bmi-heart_rate interactions are clinically meaningful",
+      "expected_impact": "medium"
+    },
+    {
+      "name": "deviation_features",
+      "source_columns": [
+        "heart_rate",
+        "bmi"
+      ],
+      "transformation": "absolute deviation from healthy reference",
+      "rationale": "distance from normal range captures risk",
+      "expected_impact": "medium"
+    },
+    {
+      "name": "missing_indicators",
+      "source_columns": [
+        "sleep_duration",
+        "calorie_expenditure",
+        "water_intake",
+        "stress_level",
+        "sleep_quality",
+        "physical_activity_level"
+      ],
+      "transformation": "binary missingness flags for cols >5% missing",
+      "rationale": "missingness pattern may carry signal",
+      "expected_impact": "low"
+    },
+    {
+      "name": "binary_encodings",
+      "source_columns": [
+        "diet_type",
+        "gender"
+      ],
+      "transformation": "one-hot/binary encoding",
+      "rationale": "convert nominal categoricals to numeric",
+      "expected_impact": "low"
+    }
+  ]
+}

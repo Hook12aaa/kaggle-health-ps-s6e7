@@ -1,0 +1,11 @@
+{
+  "primary_metric": "balanced_accuracy",
+  "metric_direction": "maximize",
+  "metrics": [
+    "balanced_accuracy",
+    "accuracy",
+    "f1_macro"
+  ],
+  "output_path": "metrics.json",
+  "extraction_command": "python -c \"import json; print(json.load(open('.auto-trainer/worktrees/exp_f98a0c1a171f/metrics.json'))['balanced_accuracy'])\""
+}

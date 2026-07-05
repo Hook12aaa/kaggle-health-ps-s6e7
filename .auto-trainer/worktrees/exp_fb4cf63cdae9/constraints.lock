@@ -1,0 +1,11 @@
+{
+  "constraints_hash": "baseline_v1",
+  "experiment_id": "exp_fb4cf63cdae9",
+  "objective": {
+    "primary_metric": "balanced_accuracy",
+    "metric_direction": "maximize",
+    "target_column": "health_condition"
+  },
+  "input_data_hash": "sha256:424d744d0344b14b7888b901d79db536f6ffbe73229809a736247ff812416fed",
+  "features_py_hash": "sha256:3ae8512cff59adca3098cdd8a350eda9536a1e0d0ed655943dc7f43c5055f399"
+}
